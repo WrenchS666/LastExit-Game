@@ -1,0 +1,18 @@
+LAST EXIT - PLAYER LICENCE
+Copyright (c) 2026 Arhan Kisa. All rights reserved.
+
+You may, free of charge:
+  - download the game and play it, alone and with others;
+  - record, stream and publish videos and pictures of your play.
+
+You may not, without written permission:
+  - change the game, or take it apart to get at its code, models, sounds or other content, except where the law allows it;
+  - upload it somewhere else, sell it, or pass it on as your own. Share the link to this page instead.
+
+This repository holds no source code, and nothing here gives rights to it.
+
+The game is a prototype and comes as it is, without any warranty.
+
+Works of others in the game stay under their own terms, see CREDITS.txt.
+This game uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United States of America
+and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
