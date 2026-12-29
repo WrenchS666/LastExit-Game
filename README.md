@@ -1,14 +1,17 @@
+[![Download the game / Oyunu indir](Images/download.png)](https://github.com/WrenchS666/LastExit-Game/releases/latest/download/LAST-EXIT.exe)
+
+**Click the green button: the game downloads. / Yeşil düğmeye bas: oyun iner.**
+No account needed. Step by step with a friend / Adım adım: **[arhan-kisa.vercel.app/play](https://arhan-kisa.vercel.app/play)**
+
 # LAST EXIT
 
 A multiplayer first-person **bodycam parkour extraction shooter**, made by one person in Unreal Engine 5.8.
 Four squads, a town full of zombies, one helicopter. Movement beats firepower.
 
-## [⬇ Download the game for Windows (1.3 GB)](https://github.com/WrenchS666/LastExit-Game/releases/latest/download/LAST-EXIT.exe)
-
 ![Main menu](Images/menu.jpg)
 
 ## Play with friends
-1. Everybody downloads the **same file** and starts **Steam** first, each with their own account.
+1. Everybody downloads the **same file** with the green button and starts **Steam** first, each with their own account.
 2. Open `LAST-EXIT.exe`. The first start unpacks the game (about 1.5 GB more), after that it opens at once.
    Windows may show "Windows protected your PC", because the file has no paid signature: *More info* → *Run anyway*.
 3. One player: **HOST MATCH** → *Who can find it*: **STEAM** → **OPEN LOBBY**.
@@ -18,7 +21,7 @@ Four squads, a town full of zombies, one helicopter. Movement beats firepower.
 Alone: **PLAY SOLO**. An AI teammate comes along.
 
 ### Türkçe
-1. Herkes yukarıdaki **aynı dosyayı** indirir ve önce kendi hesabıyla **Steam**'i açar.
+1. Herkes yeşil düğmeyle **aynı dosyayı** indirir ve önce kendi hesabıyla **Steam**'i açar.
 2. `LAST-EXIT.exe` açılır. İlk açılışta oyun kendini kurar (yaklaşık 1,5 GB daha yer ister).
    Windows uyarı verirse: *Ek bilgi* → *Yine de çalıştır*.
 3. Bir kişi: **HOST MATCH** → *Who can find it*: **STEAM** → **OPEN LOBBY**.
