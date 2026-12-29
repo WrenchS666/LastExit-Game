@@ -55,6 +55,10 @@ Every shot draws more of the dead. When gas comes, the streets kill: go up.
 
 ![Grayhollow](Images/grayhollow.jpg)
 
+## How it grew
+[![From day one to today](Images/journey.jpg)](https://arhan-kisa.vercel.app/journey)
+Every stage in pictures, from the first city of boxes to today / Yaşadıklarımız: **[arhan-kisa.vercel.app/journey](https://arhan-kisa.vercel.app/journey)**
+
 ## How it is made
 **[Development log](DevLog.md)**: what went wrong, why, and how it was solved, with what is still open.
 More about the project: [arhan-kisa.vercel.app](https://arhan-kisa.vercel.app/last-exit.html)
