@@ -61,6 +61,14 @@ More about the project: [arhan-kisa.vercel.app](https://arhan-kisa.vercel.app/la
 
 This is a prototype. Something broke? Tell me under [Issues](https://github.com/WrenchS666/LastExit-Game/issues): what you did, and what happened.
 
+## Ownership
+**Everything in this project except its design belongs to Arhan Kısa**: the game, its code, its systems and its tools.
+© 2026 Arhan Kısa. All rights reserved.
+
+*Türkçe:* Bu projede tasarım dışındaki her şey **Arhan Kısa**'ya aittir: oyun, kod, sistemler ve araçlar.
+
+Content made by others (Unreal Engine and its samples, Mixamo, scans, sounds, fonts) stays with its owners: [CREDITS](CREDITS.txt).
+
 ## What you may do
 Download it, play it, film and stream it. The source code is private. Changing the game, taking it apart or uploading it somewhere else is
 not allowed, see [LICENSE](LICENSE.txt). Used works of others: [CREDITS](CREDITS.txt).
